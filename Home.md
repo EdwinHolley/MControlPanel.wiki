@@ -12,3 +12,4 @@ Where the goal is to allow the following from a simple GUI panel;
 8. A status indicator for the Server maybe like a stoplight (red=down green=up Yellow=rebooting)
 9. (not in UI) The ability to start the server on system boot.
 0. (not in UI) The ability to get stats on the server process
+1. (not in UI) The ability to do backups of worlds and settings
