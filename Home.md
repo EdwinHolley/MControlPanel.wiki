@@ -11,5 +11,5 @@ Where the goal is to allow the following from a simple GUI panel;
 7. Toast messages (user configurable level) of things that happen in the log.
 8. A status indicator for the Server maybe like a stoplight (red=down green=up Yellow=rebooting)
 9. The ability to start the server on system boot.
-0. (not in UI) The ability to get stats on the server process
+0. The ability to get stats on the server process
 1. The ability to do backups of worlds and settings
