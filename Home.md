@@ -10,6 +10,6 @@ Where the goal is to allow the following from a simple GUI panel;
 6. The ability to minimize MControlPanel to the system tray
 7. Toast messages (user configurable level) of things that happen in the log.
 8. A status indicator for the Server maybe like a stoplight (red=down green=up Yellow=rebooting)
-9. (not in UI) The ability to start the server on system boot.
+9. The ability to start the server on system boot.
 0. (not in UI) The ability to get stats on the server process
-1. (not in UI) The ability to do backups of worlds and settings
+1. The ability to do backups of worlds and settings
